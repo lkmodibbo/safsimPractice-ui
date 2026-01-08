@@ -1,0 +1,59 @@
+<svg width="240" height="202" viewBox="0 0 240 202" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_5025_74863)">
+<rect width="240" height="202" rx="16" fill="#F2F2F7"/>
+<g clip-path="url(#clip1_5025_74863)">
+<rect width="240" height="154" fill="white"/>
+<rect x="4" y="4" width="148" height="146" rx="12" fill="#F2F2F7"/>
+<rect x="156" y="4" width="80" height="71" rx="12" fill="#F2F2F7"/>
+<rect x="156" y="79" width="80" height="71" rx="12" fill="#F2F2F7"/>
+<foreignObject x="-29.3765" y="68.6235" width="298.753" height="96.7529"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(3px);clip-path:url(#bgblur_2_5025_74863_clip_path);height:100%;width:100%"></div></foreignObject><g filter="url(#filter0_ddd_5025_74863)" data-figma-bg-blur-radius="6">
+<path d="M0 154H240V136H124.226C120.208 136 116.254 134.991 112.727 133.066L86.8348 118.934C83.308 117.009 79.3544 116 75.3364 116H0V154Z" fill="url(#paint0_linear_5025_74863)" shape-rendering="crispEdges"/>
+<path d="M-0.5 115.5V154.5H240.5V135.5H124.226C120.291 135.5 116.42 134.512 112.967 132.627L87.0742 118.495L86.3945 118.138C82.9696 116.405 79.1822 115.5 75.3369 115.5H-0.5Z" stroke="url(#paint1_linear_5025_74863)" shape-rendering="crispEdges"/>
+</g>
+</g>
+</g>
+<rect x="0.5" y="0.5" width="239" height="201" rx="15.5" stroke="#E5E4EA"/>
+<defs>
+<filter id="filter0_ddd_5025_74863" x="-29.3765" y="68.6235" width="298.753" height="96.7529" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="3.62355" operator="erode" in="SourceAlpha" result="effect1_dropShadow_5025_74863"/>
+<feOffset dy="-18"/>
+<feGaussianBlur stdDeviation="16"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.04 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_5025_74863"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="3.62355" operator="erode" in="SourceAlpha" result="effect2_dropShadow_5025_74863"/>
+<feOffset dy="-8"/>
+<feGaussianBlur stdDeviation="8"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.04 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_5025_74863" result="effect2_dropShadow_5025_74863"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="1.81177" operator="erode" in="SourceAlpha" result="effect3_dropShadow_5025_74863"/>
+<feOffset dy="-6"/>
+<feGaussianBlur stdDeviation="4"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.04 0"/>
+<feBlend mode="normal" in2="effect2_dropShadow_5025_74863" result="effect3_dropShadow_5025_74863"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect3_dropShadow_5025_74863" result="shape"/>
+</filter>
+<clipPath id="bgblur_2_5025_74863_clip_path" transform="translate(29.3765 -68.6235)"><path d="M0 154H240V136H124.226C120.208 136 116.254 134.991 112.727 133.066L86.8348 118.934C83.308 117.009 79.3544 116 75.3364 116H0V154Z"/>
+</clipPath><linearGradient id="paint0_linear_5025_74863" x1="120" y1="154" x2="120" y2="86" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F2F2F7"/>
+<stop offset="1" stop-color="#F2F2F7" stop-opacity="0.2"/>
+</linearGradient>
+<linearGradient id="paint1_linear_5025_74863" x1="240" y1="135" x2="0" y2="135" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.2"/>
+<stop offset="0.45" stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0.2"/>
+</linearGradient>
+<clipPath id="clip0_5025_74863">
+<rect width="240" height="202" rx="16" fill="white"/>
+</clipPath>
+<clipPath id="clip1_5025_74863">
+<rect width="240" height="154" fill="white"/>
+</clipPath>
+</defs>
+</svg>

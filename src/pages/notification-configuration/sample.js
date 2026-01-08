@@ -1,0 +1,106 @@
+export const sampleNotifications = [
+  {
+    id: '7c16c701-2d31-40ea-b96d-56c13d461f07',
+    last_sent_date: '2022-10-31',
+    date_created: '2022-10-31',
+    start_date: '2022-03-31',
+    title: 'PROPER TEST 1',
+    channels: [
+      {
+        id: 'cbd14f7c-8285-47b6-96a9-6964bd6f715e',
+        name: 'EMAIL',
+      },
+      {
+        id: 'c3ae63a1-ed53-404b-8930-371fa9c93fdf',
+        name: 'WHATSAPP',
+      },
+      {
+        id: 'aa0b19c5-bca7-4461-95c3-7497d5380a90',
+        name: 'IN_APP',
+      },
+    ],
+    body: 'Channel test one. Success',
+    recipients: [
+      {
+        type: 'GROUP',
+        value: 'ALL_PARENTS',
+      },
+      {
+        type: 'EMAIL',
+        value: 'abdulmujeeb@flexisaf.com',
+      },
+    ],
+    time: '16:50+01:00',
+    status: 'SENT',
+    frequency: 'DAILY',
+    type: 'ONE_OFF',
+    delivery_day: null,
+  },
+  {
+    id: '7c16c701-2d31-40ea-b96d-56c13d461f07',
+    last_sent_date: '2022-10-31',
+    date_created: '2022-10-31',
+    start_date: '2022-03-31',
+    title: 'PROPER TEST 1',
+    channels: [
+      {
+        id: 'cbd14f7c-8285-47b6-96a9-6964bd6f715e',
+        name: 'EMAIL',
+      },
+      {
+        id: 'c3ae63a1-ed53-404b-8930-371fa9c93fdf',
+        name: 'WHATSAPP',
+      },
+      {
+        id: 'aa0b19c5-bca7-4461-95c3-7497d5380a90',
+        name: 'IN_APP',
+      },
+    ],
+    body: 'Channel test one. Success',
+    recipients: [
+      {
+        type: 'WHATSAPP',
+        value: 'ALL_PARENTS',
+      },
+      {
+        type: 'IN_APP',
+        value: 'abdulmujeeb@flexisaf.com',
+      },
+    ],
+    time: '16:50+01:00',
+    status: 'SENT',
+    frequency: 'DAILY',
+    type: 'ONE_OFF',
+    delivery_day: null,
+  },
+  {
+    body: '<p>jhbjbgvjh gjbhj</p>',
+    channels: [{ id: 'cbd14f7c-8285-47b6-96a9-6964bd6f715e', name: 'EMAIL' }],
+    date_created: '2022-11-11',
+    delivery_day: 'FRIDAY',
+    frequency: 'WEEKLY',
+    id: 'abdf7c23-b006-4fa4-a959-6eebca0aaa45',
+    last_sent_date: null,
+    recipients: [{ type: 'GROUP', value: 'ALL_PARENTS' }],
+    start_date: '2022-11-11',
+    status: 'ACTIVE',
+    time: '00:05Z',
+    title: 'hgvhgjjgvhjgvbhn',
+    type: 'RECURRING',
+  },
+  {
+    body: '<p>Dear Parent,&nbsp;<br><br>We are all encouraged to come for the meeting taking place at the school play ground on the 17th of every month.</p>\n<p>&nbsp;</p>\n<p>Best regards.</p>',
+    channels: [{ id: 'cbd14f7c-8285-47b6-96a9-6964bd6f715e', name: 'EMAIL' }],
+    date_created: '2022-11-11',
+    delivery_day: 'FRIDAY',
+    frequency: 'MONTHLY',
+    id: '597db942-8357-4f14-87c2-c87d99919571',
+    last_sent_date: null,
+    recipients: [{ type: 'EMAIL', value: 'ijeh.michael@flexisaf.com' }],
+    start_date: '2022-11-11',
+    status: 'ACTIVE',
+    time: '00:31Z',
+    title: 'Announcement of PTA Meeting ',
+    type: 'RECURRING',
+  },
+];

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="646" viewBox="0 0 1920 646">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_8454" data-name="Rectangle 8454" width="1920" height="646" fill="rgba(0,102,245,0.1)"/>
+    </clipPath>
+  </defs>
+  <g id="pattern" clip-path="url(#clip-path)">
+    <rect id="Rectangle_8453" data-name="Rectangle 8453" width="1920" height="646" fill="rgba(0,102,245,0.1)"/>
+    <path id="Path_11471" data-name="Path 11471" d="M261.865,318.424C955.36,1078.4,1642.174,1021.462,2324.532,345.782c52.168-52.172,133.608,4.455,102.112,72.529-147.286,315.253-464.766,734.849-1106.085,757.436C620.067,1200.564,298.133,724.338,157.526,390.955c-29.266-68.076,54.4-126.923,104.339-72.532" transform="translate(-332.574 -297.079)" fill="rgba(255,255,255,0.3)"/>
+  </g>
+</svg>

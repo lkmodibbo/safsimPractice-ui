@@ -1,0 +1,34 @@
+<svg width="80" height="16" viewBox="0 0 80 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1721_9312)">
+<path d="M7.9987 11.513L12.1187 13.9997L11.0254 9.31301L14.6654 6.15967L9.87203 5.75301L7.9987 1.33301L6.12536 5.75301L1.33203 6.15967L4.97203 9.31301L3.8787 13.9997L7.9987 11.513Z" fill="#F2C02E"/>
+</g>
+<g clip-path="url(#clip1_1721_9312)">
+<path d="M23.9987 11.513L28.1187 13.9997L27.0254 9.31301L30.6654 6.15967L25.872 5.75301L23.9987 1.33301L22.1254 5.75301L17.332 6.15967L20.972 9.31301L19.8787 13.9997L23.9987 11.513Z" fill="#F2C02E"/>
+</g>
+<g clip-path="url(#clip2_1721_9312)">
+<path d="M39.9987 11.513L44.1187 13.9997L43.0254 9.31301L46.6654 6.15967L41.872 5.75301L39.9987 1.33301L38.1254 5.75301L33.332 6.15967L36.972 9.31301L35.8787 13.9997L39.9987 11.513Z" fill="#F2C02E"/>
+</g>
+<g clip-path="url(#clip3_1721_9312)">
+<path d="M55.9987 11.513L60.1187 13.9997L59.0254 9.31301L62.6654 6.15967L57.872 5.75301L55.9987 1.33301L54.1254 5.75301L49.332 6.15967L52.972 9.31301L51.8787 13.9997L55.9987 11.513Z" fill="#F2C02E"/>
+</g>
+<g clip-path="url(#clip4_1721_9312)">
+<path d="M71.9987 11.513L76.1187 13.9997L75.0254 9.31301L78.6654 6.15967L73.872 5.75301L71.9987 1.33301L70.1254 5.75301L65.332 6.15967L68.972 9.31301L67.8787 13.9997L71.9987 11.513Z" fill="#F2C02E"/>
+</g>
+<defs>
+<clipPath id="clip0_1721_9312">
+<rect width="16" height="16" fill="white"/>
+</clipPath>
+<clipPath id="clip1_1721_9312">
+<rect width="16" height="16" fill="white" transform="translate(16)"/>
+</clipPath>
+<clipPath id="clip2_1721_9312">
+<rect width="16" height="16" fill="white" transform="translate(32)"/>
+</clipPath>
+<clipPath id="clip3_1721_9312">
+<rect width="16" height="16" fill="white" transform="translate(48)"/>
+</clipPath>
+<clipPath id="clip4_1721_9312">
+<rect width="16" height="16" fill="white" transform="translate(64)"/>
+</clipPath>
+</defs>
+</svg>
