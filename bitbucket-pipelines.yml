@@ -1,0 +1,130 @@
+image: node:12.18.3
+
+pipelines:
+  default:
+    - step:
+        caches:
+          - node
+        script:
+          - mv .npmrc_config .npmrc
+          - yarn install --ignore-engines
+          - yarn test
+  branches:
+    develop:
+      - step:
+          size: 2x
+          caches:
+            - node
+          name: Build Application
+          script:
+            - mv .npmrc_config .npmrc
+            - unset CI
+            - export NODE_OPTIONS=--max_old_space_size=3072
+            - yarn install --ignore-engines
+            - REACT_APP_ENV=development yarn build
+          artifacts:
+            - build/**
+      - step:
+          name: Push to ECR
+          services:
+            - docker
+          caches:
+            - docker
+          script:
+            - docker build -f Dockerfile -t safsims-ui-dev .
+            - pipe: atlassian/aws-ecr-push-image:1.1.3
+              variables:
+                AWS_ACCESS_KEY_ID: $AWS_ACCESS_KEY
+                AWS_SECRET_ACCESS_KEY: $AWS_SECRET_KEY
+                AWS_DEFAULT_REGION: $AWS_REGION
+                IMAGE_NAME: safsims-ui-dev
+                TAGS: '${BITBUCKET_BUILD_NUMBER} latest'
+      - step:
+          name: Deploy to ECS
+          deployment: Development
+          script:
+            - pipe: atlassian/aws-ecs-deploy:1.0.0
+              variables:
+                AWS_ACCESS_KEY_ID: $AWS_ACCESS_KEY
+                AWS_SECRET_ACCESS_KEY: $AWS_SECRET_KEY
+                AWS_DEFAULT_REGION: $AWS_REGION
+                CLUSTER_NAME: $CLUSTER_NAME
+                SERVICE_NAME: $SERVICE_NAME
+                TASK_DEFINITION: aws_ecr_task_definition_dev.json
+    stage:
+      - step:
+          size: 2x
+          caches:
+            - node
+          name: Build Application
+          script:
+            - mv .npmrc_config .npmrc
+            - unset CI
+            - export NODE_OPTIONS=--max_old_space_size=3072
+            - yarn install --ignore-engines
+            - REACT_APP_ENV=staging yarn build
+          artifacts:
+            - build/**
+      - step:
+          name: Push to ECR
+          services:
+            - docker
+          caches:
+            - docker
+          script:
+            - docker build -f Dockerfile -t safsims-ui-stage .
+            - pipe: atlassian/aws-ecr-push-image:1.1.3
+              variables:
+                AWS_ACCESS_KEY_ID: $AWS_ACCESS_KEY
+                AWS_SECRET_ACCESS_KEY: $AWS_SECRET_KEY
+                AWS_DEFAULT_REGION: $AWS_REGION
+                IMAGE_NAME: safsims-ui-stage
+                TAGS: '${BITBUCKET_BUILD_NUMBER} latest'
+      - step:
+          name: Deploy to ECS
+          deployment: Staging
+          script:
+            - pipe: atlassian/aws-ecs-deploy:1.0.0
+              variables:
+                AWS_ACCESS_KEY_ID: $AWS_ACCESS_KEY
+                AWS_SECRET_ACCESS_KEY: $AWS_SECRET_KEY
+                AWS_DEFAULT_REGION: $AWS_REGION
+                CLUSTER_NAME: $CLUSTER_NAME
+                SERVICE_NAME: $SERVICE_NAME
+                TASK_DEFINITION: aws_ecr_task_definition_stage.json
+    master:
+      - step:
+          size: 2x
+          caches:
+            - node
+          name: Build Application
+          script:
+            - mv .npmrc_config .npmrc
+            - unset CI
+            - export NODE_OPTIONS=--max_old_space_size=3072
+            - yarn install --ignore-engines
+            - REACT_APP_ENV=production yarn build
+          artifacts:
+            - build/**
+      - step:
+          name: Publish to AWS
+          deployment: Production
+          script:
+            - pipe: atlassian/aws-s3-deploy:0.3.8
+              variables:
+                AWS_ACCESS_KEY_ID: $AWS_ACCESS_KEY
+                AWS_SECRET_ACCESS_KEY: $AWS_SECRET_KEY
+                AWS_DEFAULT_REGION: $AWS_REGION
+                S3_BUCKET: $BUCKET_NAME
+                LOCAL_PATH: 'build'
+                ACL: 'public-read'
+      - step:
+          name: Invalidate Cloudfront Objects
+          script:
+            - pipe: atlassian/aws-cloudfront-invalidate:0.6.0
+              variables:
+                AWS_ACCESS_KEY_ID: $AWS_ACCESS_KEY
+                AWS_SECRET_ACCESS_KEY: $AWS_SECRET_KEY
+                AWS_DEFAULT_REGION: $AWS_REGION
+                DISTRIBUTION_ID: $DISTRIBUTION_ID
+                PATHS: '/*'

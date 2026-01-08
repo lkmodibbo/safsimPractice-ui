@@ -1,0 +1,31 @@
+{
+  "family": "safsims-ui-stage",
+  "requiresCompatibilities": ["EC2"],
+  "networkMode": "bridge",
+  "executionRoleArn": "arn:aws:iam::561989917970:role/shared-ecs-task-execution-role",
+  "containerDefinitions": [
+    {
+      "essential": true,
+      "memory": 128,
+      "cpu": 128,
+      "name": "safsims-ui-stage",
+      "image": "561989917970.dkr.ecr.us-east-1.amazonaws.com/safsims-ui-stage",
+      "portMappings": [
+        {
+          "containerPort": 80,
+          "protocol": "tcp"
+        }
+      ],
+      "environment": [],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "safsims-ui-stage",
+          "awslogs-region": "us-east-1",
+          "awslogs-create-group": "true",
+          "awslogs-stream-prefix": "safsims-ui-stage"
+        }
+      }
+    }
+  ]
+}
